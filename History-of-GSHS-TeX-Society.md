@@ -1,15 +1,23 @@
-- 2015.7.18 Motivation - hletrd's [thesis](https://github.com/hletrd/thesis/commit/27a461f0ac69324a7c4f8584142d7d855a2eb59a) on facebook 
+- 2015.7.18 Motivation - [hletrd](github.com/hletrd)'s [thesis](https://github.com/hletrd/thesis/commit/27a461f0ac69324a7c4f8584142d7d855a2eb59a) on facebook 
 - 2015.8.4 **gshslatexintro(GSHS LaTeX Intro)** GitHub organization 설립, 임시 홈페이지 개설
   - 초기 목적 : 학생들이 LaTeX을 조금 더 쉽게 배울 수 있는 기회를 마련(입문서, 예시 제공), LaTeX 인지도 향상
 - 2015.10 목진욱 선생님에 의해 발견(?)
 - 2015.11 R&E 보고서 양식의 문제점 발견 및 수정, TeX 사용자협회의 필요성 대두
   - 단순한 'LaTeX 스터디'에서 각종 양식들을 수정, 제공하는 단체로 발전
+
+> **TeX 사용에 대한 진입 장벽을 없애고, TeX 을 사용한다면 누구나 쓸 수 있는 각종 양식 파일을 공유하고 공동 편집하자!**
+
 - 2015.12 'GSHS LaTeX Intro' 에서 'GSHS TeX Society'(**경기과학고 TeX 사용자협회**) 로 개명
 - 2015.12.22 [경기과학고 TeX 사용자 협회](https://www.facebook.com/gshstexsociety) 페이스북 페이지 개설
-- 2016.4 현재(2016.9)의 공식 [웹사이트](http://chanspi.ddns.net/gshs/LaTeX) 개설
+- 2016.4 사설 서버 기반의 [웹사이트](http://chanspi.ddns.net/gshs/LaTeX) 개설
 - 2016.4-6 경기과학고 32기(당시 3학년) 사이에서 프린트물 기반의 스터디 문화 장려에 기여, LaTeX 인지도 대폭 향상
 - 2016.8.8 제 1회 경기과학고 텍 워크샵 개최
   - 32기 20여명, 33기 2명, 34기 1명 참가
+  - 경기과학고 텍 사용자협회에 대한 인지도 대폭 향상
 - 2016.8.11 교내 전용 서버(122.203.53.111) 구축 
-  - 추후 latex.gs.hs.kr 도메인 등록 예정
-- 2016.9 현재 - 휴먼테크논문대회, 화학실험보고서, R&E보고서, 졸업논문, 독후감 등 양식 파일들, 매나니 화성학 강의, 시험범위 정리노트 등 예시 파일들, ver2.0 입문서([Day0](http://chanspi.ddns.net/gshs/LaTeX_Files//An-Introduction-to-LaTeX/An%20Introduction%20to%20LaTeX-ver2.0_beamer/GSHSLaTeXIntro_Day0.pdf),[Day1](http://chanspi.ddns.net/gshs/LaTeX_Files//An-Introduction-to-LaTeX/An%20Introduction%20to%20LaTeX-ver2.0_beamer/GSHSLaTeXIntro_Day1.pdf),[Day2](http://chanspi.ddns.net/gshs/LaTeX_Files//An-Introduction-to-LaTeX/An%20Introduction%20to%20LaTeX-ver2.0_beamer/GSHSLaTeXIntro_Day2.pdf)) 등 제공중.
+- 2016.9.10 [latex.gs.hs.kr](latex.gs.hs.kr) 도메인 등록
+- 2016.9.19 [latex project homepage](latex-project.org)의 디자인에 맞추어 홈페이지 전면 개편
+- 2016.10.5 제 2회 경기과학고 텍 워크샵 개최 (예정)
+  - 최초의 **공식적** 행사
+  - 물리/수학 분과 기초 R&E 연구생, 전교생 및 전교직원 대상
+- 2016.10 현재 - 휴먼테크논문대회, 화학실험보고서, R&E보고서, 졸업논문, 독후감 등 양식 파일들, 매나니 화성학 강의, 시험범위 정리노트 등 예시 파일들, ver2.0 입문서([Day0](http://latex.gs.hs.kr/files/An-Introduction-to-LaTeX/An%20Introduction%20to%20LaTeX-ver2.0_beamer/GSHSLaTeXIntro_Day0.pdf),[Day1](http://latex.gs.hs.kr/files/An-Introduction-to-LaTeX/An%20Introduction%20to%20LaTeX-ver2.0_beamer/GSHSLaTeXIntro_Day1.pdf),[Day2](http://latex.gs.hs.kr/files/An-Introduction-to-LaTeX/An%20Introduction%20to%20LaTeX-ver2.0_beamer/GSHSLaTeXIntro_Day2.pdf)) 등 제공중.
