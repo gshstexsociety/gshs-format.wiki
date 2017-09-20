@@ -16,9 +16,12 @@
 - 2016.08.11 교내 전용 서버 구축 
 - 2016.09.10 [latex.gs.hs.kr](http://latex.gs.hs.kr) 도메인 등록
 - 2016.09.19 [latex project homepage](https://latex-project.org)의 디자인에 맞추어 홈페이지 전면 개편
-- 2016.10.05 제 2회 경기과학고 텍 워크샵 개최 (예정)
+- 2016.10.05 제 2회 경기과학고 텍 워크샵 개최
   - 최초의 **공식적** 행사
   - 물리/수학 분과 기초 R&E 연구생, 전교생 및 전교직원 대상
 - 2017.02.03 1대 회장 [32기 박승원](https://github.com/seungwonpark) 퇴임
 - 2017.02.04 2대 회장 [33기 김경태](https://github.com/Kim-kyeongtae) 취임
-- 2017.02 현재 - 휴먼테크논문대회, 화학실험보고서, R&E보고서, 졸업논문, 독후감 등 양식 파일들 / 매나니 화성학 강의, 시험범위 정리노트 등 예시 파일들 / beamer 기반의 LaTeX 입문서([Day0](http://latex.gs.hs.kr/files/An-Introduction-to-LaTeX/An%20Introduction%20to%20LaTeX-ver2.0_beamer/GSHSLaTeXIntro_Day0.pdf),[Day1](http://latex.gs.hs.kr/files/An-Introduction-to-LaTeX/An%20Introduction%20to%20LaTeX-ver2.0_beamer/GSHSLaTeXIntro_Day1.pdf),[Day2](http://latex.gs.hs.kr/files/An-Introduction-to-LaTeX/An%20Introduction%20to%20LaTeX-ver2.0_beamer/GSHSLaTeXIntro_Day2.pdf)) 등 제공중.
+- 2017.03.21,28 제 3회 경기과학고 텍 워크샵 개최
+  - 전학년 대상, 약 50명 참여
+- 2017.08.31 협회 회원 및 경기과학고 구성원을 위한 Slack 개설
+- 2017.09 현재 - 휴먼테크논문대회, 화학실험보고서, R&E보고서, 졸업논문, 독후감 등 양식 파일들 / 매나니 화성학 강의, 시험범위 정리노트 등 예시 파일들 / beamer 기반의 LaTeX 입문서([Day1](http://latex.gs.hs.kr/files/An-Introduction-to-LaTeX/An%20Introduction%20to%20LaTeX-ver2.0_beamer/GSHSLaTeXIntro_Day1.pdf), [Day2](http://latex.gs.hs.kr/files/An-Introduction-to-LaTeX/An%20Introduction%20to%20LaTeX-ver2.0_beamer/GSHSLaTeXIntro_Day2.pdf), LaTeX by Example) 등 제공중.
