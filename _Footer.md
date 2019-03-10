@@ -1,0 +1,1 @@
+2019.02.11 3대 회장 [34기 송현진](https://github.com/PhysSong) 퇴임
