@@ -31,3 +31,5 @@
 - 2019.02.12 4대 회장 [35기 이정민](https://github.com/Jungmin2) 취임
 - 2019.06.04,11 제 4회 경기과학고 텍 워크샵 개최
   - 전 학년 대상
+- 2020.01.03 [35기 이정민](https://github.com/Jungmin2) 퇴임
+- 2020.01.04 [36기 성재용](https://github.com/buttercrab) 취임
